@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+.next/
+.turbo/
+.vercel/
+dist/
+build/
+out/
+
+# Env / secrets — Doppler is the source of truth, never commit local fallbacks
+.env
+.env.local
+.env.*.local
+*.env
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.example.json
+.idea/
+
+# Test artifacts
+coverage/
+playwright-report/
+test-results/
+
+# Drizzle generated SQL is committed (drizzle/); local snapshots are not
+drizzle/meta/_journal.json.bak
+
+# Fly secrets cache
+.fly/
+
+# Doppler local config
+.doppler/
+
+# Cached transcripts / scratch
+.cache/
+tmp/
